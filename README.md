@@ -97,12 +97,12 @@ The original implementation successfully provisioned an ARM64 instance on its 11
 ## Disclaimer
 
 This is an independent project and is not affiliated with Oracle.
-<img width="1920" height="1080" alt="Screenshot (630)" src="https://github.com/user-attachments/assets/d9f0cfe1-2649-40c7-bfe6-e63db00af999" />
-<img width="1461" height="862" alt="Screenshot (631)" src="https://github.com/user-attachments/assets/994bb47e-296d-4648-a98e-573d2ea34629" />
-
 
 Instance availability and free-tier eligibility depend on Oracle's policies, account configuration and regional capacity. Zero recorded charges during testing do not guarantee future zero-cost operation.
 
 ---
 
 Built to make cloud infrastructure simpler, safer and more accessible.
+
+<img width="1639" height="871" alt="Screenshot (630)" src="https://github.com/user-attachments/assets/f616040b-efee-4954-8907-1daa510a90e3" />
+<img width="1461" height="862" alt="Screenshot (631)" src="https://github.com/user-attachments/assets/60f40519-8e24-4a7d-b6f8-770a64dad458" />
